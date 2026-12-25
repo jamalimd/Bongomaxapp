@@ -1,0 +1,6 @@
+{
+  "name": "JAMALI TECH",
+  "description": "ONE PLATFORM. UNLIMITED DIGITAL EXPERIENCE. Streaming movies, music, comedy, digital marketplace, Tanzanian mobile payments, and Heroku-powered WhatsApp bot deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

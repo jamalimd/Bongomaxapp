@@ -1,0 +1,272 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #05050d;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #05050d;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Refined glassmorphism and surface tokens matching #05050d cosmic canvas */
+.jamali-surface {
+  background-color: rgba(14, 15, 30, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.jamali-surface-elevated {
+  background-color: rgba(18, 20, 40, 0.9);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(139, 92, 246, 0.28);
+}
+
+.bp-auth-glass {
+  background: linear-gradient(165deg, rgba(22, 18, 48, 0.82) 0%, rgba(10, 11, 26, 0.92) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(139, 92, 246, 0.35);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 40px rgba(124, 58, 237, 0.16);
+}
+
+.bp-card-gold {
+  background: linear-gradient(160deg, rgba(22, 18, 40, 0.9) 0%, rgba(10, 10, 22, 0.94) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(245, 198, 92, 0.42);
+  box-shadow: 0 0 32px rgba(245, 158, 11, 0.08), inset 0 1px 0 rgba(253, 230, 138, 0.18);
+}
+
+.bp-gold-badge {
+  background: linear-gradient(90deg, rgba(120, 82, 18, 0.55) 0%, rgba(65, 42, 10, 0.72) 100%);
+  border: 1px solid rgba(251, 191, 36, 0.55);
+  color: #fde68a;
+  box-shadow: 0 0 18px rgba(251, 191, 36, 0.14);
+}
+
+.bp-tile-shadow {
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.bp-player-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+.bp-player-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #fde68a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 12px rgba(251, 191, 36, 0.85);
+  cursor: pointer;
+}
+
+.bp-player-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #fde68a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 12px rgba(251, 191, 36, 0.85);
+  cursor: pointer;
+}
+
+.bp-hide-scrollbar {
+  scrollbar-width: none;
+}
+
+.bp-hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.jamali-headline {
+  text-wrap: balance;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070710;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.45);
+}
+
+/* Festive Christmas Splash Animations */
+@keyframes xmas-snowfall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  88% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate3d(38px, 110vh, 0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes xmas-float {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.025);
+  }
+}
+
+@keyframes xmas-gift-bounce {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  18% {
+    transform: translateY(-7px) rotate(-6deg) scale(1.08);
+  }
+  32% {
+    transform: translateY(-2px) rotate(6deg) scale(1.05);
+  }
+  46% {
+    transform: translateY(-5px) rotate(-3deg) scale(1.03);
+  }
+  60% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes xmas-twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.75);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes xmas-shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.xmas-snowflake {
+  animation-name: xmas-snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+.xmas-float {
+  animation: xmas-float 3.6s ease-in-out infinite;
+}
+
+.xmas-gift-bounce {
+  animation: xmas-gift-bounce 2.2s ease-in-out infinite;
+}
+
+.xmas-twinkle {
+  animation: xmas-twinkle 2.4s ease-in-out infinite;
+}
+
+.xmas-gold-text {
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #fde68a 25%,
+    #ffffff 50%,
+    #fecaca 75%,
+    #ffffff 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: xmas-shimmer 3s linear infinite;
+}
+
+.xmas-progress-shimmer {
+  background: linear-gradient(90deg, #991b1b 0%, #ef4444 30%, #ffffff 50%, #fbbf24 72%, #dc2626 100%);
+  background-size: 200% 100%;
+  animation: xmas-shimmer 1.8s linear infinite;
+}
+
+@keyframes xmas-gift-mini {
+  0%, 100% {
+    transform: translateY(0px) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(6deg);
+  }
+}
+
+.xmas-gift-mini {
+  animation: xmas-gift-mini 2.6s ease-in-out infinite;
+}
+
+@keyframes xmas-santa-drift {
+  0%, 100% {
+    transform: translateY(0px) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(2deg);
+  }
+}
+
+.xmas-santa-drift {
+  animation: xmas-santa-drift 3.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

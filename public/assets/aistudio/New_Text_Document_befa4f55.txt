@@ -1,0 +1,111 @@
+https://drive.google.com/file/d/1yaZEbdvFYkl5XF7HXwkpZWYEsXpmt4JB/view?usp=drivesdk
+
+https://drive.google.com/file/d/1xf1P-CRCIk7wJ7dDVegbDoiCq6gtOIOs/view?usp=drivesdk
+
+https://drive.google.com/file/d/18CpmGubfqKe0SX5kFi5kw1RrHcpFDC-u/view?usp=drivesdk
+
+
+
+
+const INITIAL_CHANNELS = [
+
+    {
+        name: 'Red Bull TV',
+        category: 'Sports',
+        description: 'Sports and adventure entertainment.',
+        poster: '',
+        streamUrl:
+            'https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8',
+        enabled: true,
+        featured: true
+    },
+
+    {
+        name: 'Cartoon Network 1',
+        category: 'Kids',
+        description: 'Animated television entertainment.',
+        poster: '',
+        streamUrl:
+            'https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network-avc1_2000000=13-mp4a_256000_eng=6.m3u8',
+        enabled: false,
+        featured: false
+    },
+
+    {
+        name: 'Cartoon Network 2',
+        category: 'Kids',
+        description: 'Alternative Cartoon Network stream.',
+        poster: '',
+        streamUrl:
+            'https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network-avc1_3000000=12-mp4a_256000_eng=6.m3u8',
+        enabled: false,
+        featured: false
+    },
+
+    {
+        name: 'Polar TV',
+        category: 'General',
+        description: 'Live television.',
+        poster: '',
+        streamUrl:
+            'https://stream.polar.cz/vctv/vctvlive-1/chunklist_w379495516.m3u8',
+        enabled: false,
+        featured: false
+    },
+
+    {
+        name: 'Rakuten Entertainment',
+        category: 'Entertainment',
+        description: 'Entertainment channel.',
+        poster: '',
+        streamUrl:
+            'https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/1080p/index.m3u8',
+        enabled: false,
+        featured: false
+    },
+
+    {
+        name: 'BBC Top Gear',
+        category: 'Entertainment',
+        description: 'Automotive entertainment.',
+        poster: '',
+        streamUrl:
+            'https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/240p-en-cc/index.m3u8',
+        enabled: false,
+        featured: false
+    },
+
+    {
+        name: 'Baby Shark TV',
+        category: 'Kids',
+        description: 'Animated entertainment.',
+        poster: '',
+        streamUrl:
+            'https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/manifest/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/1a4a07f8-d53d-4f1c-8748-8dad74799eb3/0.m3u8',
+        enabled: false,
+        featured: false
+    },
+
+    {
+        name: 'Dry Bar Comedy',
+        category: 'Comedy',
+        description: 'Comedy entertainment.',
+        poster: '',
+        streamUrl:
+            'https://drybar-drybarcomedy-1-au.samsung.wurl.tv/2000.m3u8',
+        enabled: false,
+        featured: false
+    },
+
+    {
+        name: 'Encrypted DASH Test',
+        category: 'Test',
+        description: 'Encrypted DASH requiring authorized DRM playback.',
+        poster: '',
+        streamUrl:
+            'https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd',
+        enabled: false,
+        featured: false
+    }
+
+];
