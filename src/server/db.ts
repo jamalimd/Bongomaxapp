@@ -24,6 +24,7 @@ export const dbPath = DB_PATH;
 function openHealthyDatabase(filePath: string): DatabaseSync {
   const tryOpen = () => {
     const instance = new DatabaseSync(filePath);
+    instance.exec('PRAGMA busy_timeout = 5000;');
     instance.exec('PRAGMA foreign_keys = ON;');
     instance.exec('PRAGMA journal_mode = WAL;');
     return instance;

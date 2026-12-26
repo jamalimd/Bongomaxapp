@@ -64,7 +64,16 @@ function resolvePort(): number {
     const parsed = Number(process.argv[portFlagIdx + 1]);
     if (Number.isInteger(parsed) && parsed > 0) return parsed;
   }
-  return Number(process.env.PORT) || 3000;
+  const defaultAppPort = Number(process.env.DEFAULT_APP_PORT);
+  if (Number.isInteger(defaultAppPort) && defaultAppPort > 0) {
+    return defaultAppPort;
+  }
+  const nginxPort = Number(process.env.NGINX_PORT);
+  const envPort = Number(process.env.PORT);
+  if (Number.isInteger(envPort) && envPort > 0 && envPort !== nginxPort) {
+    return envPort;
+  }
+  return 3000;
 }
 
 const COIN_PRICE_TZS = 100;
@@ -4196,6 +4205,7 @@ async function startServer() {
     const vitePromise = createViteServer({
       server: {
         middlewareMode: true,
+        allowedHosts: true,
         hmr: process.env.DISABLE_HMR === 'true' ? false : true,
       },
       appType: 'spa',
